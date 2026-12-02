@@ -1,0 +1,229 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "P0 (Depósito)",
+        "descricao": "Ponto de partida/retorno (original)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.097269,
+          -5.1455269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "P1",
+        "descricao": "Entrega 1 (original)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.0930418,
+          -5.145356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "P2",
+        "descricao": "Entrega 2 (original)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.093192,
+          -5.1427487
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "P3",
+        "descricao": "Entrega 3 (original)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.0879349,
+          -5.1418083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "P4",
+        "descricao": "Entrega 4 (original)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.0929774,
+          -5.148412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "P5",
+        "descricao": "Entrega 5 (original)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.098771,
+          -5.1485189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "P6",
+        "descricao": "Entrega 6 - Oeste"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.10185,
+          -5.1432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "P7",
+        "descricao": "Entrega 7 - Norte"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.0956,
+          -5.1394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "P8",
+        "descricao": "Entrega 8 - Sudeste"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.0891,
+          -5.1476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "P9",
+        "descricao": "Entrega 9 - Leste"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.0852,
+          -5.1449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "P10",
+        "descricao": "Entrega 10 - Sudoeste"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.1024,
+          -5.1508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "P11",
+        "descricao": "Entrega 11 - Sul"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.0961,
+          -5.1523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "P12",
+        "descricao": "Entrega 12 - Sul/Leste"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.0905,
+          -5.1519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "P13",
+        "descricao": "Entrega 13 - Nordeste"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.0846,
+          -5.1391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "P14",
+        "descricao": "Entrega 14 - Noroeste"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.0998,
+          -5.1386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nome": "P15",
+        "descricao": "Entrega 15 - Extremo Sudeste"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.0868,
+          -5.1504
+        ]
+      }
+    }
+  ]
+}
