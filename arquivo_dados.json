@@ -3,7 +3,9 @@
   "features": [
     {
       "type": "Feature",
-      "properties": {},
+      "properties": {
+        "name": "izabel"
+      },
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -14,7 +16,10 @@
     },
     {
       "type": "Feature",
-      "properties": {},
+      "properties": {
+        "name": "thiago",
+        "": 0
+      },
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -25,7 +30,9 @@
     },
     {
       "type": "Feature",
-      "properties": {},
+      "properties": {
+        "name": "trakinas"
+      },
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -36,7 +43,9 @@
     },
     {
       "type": "Feature",
-      "properties": {},
+      "properties": {
+        "name": "yago"
+      },
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -47,7 +56,9 @@
     },
     {
       "type": "Feature",
-      "properties": {},
+      "properties": {
+        "name": "felipe"
+      },
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -58,7 +69,9 @@
     },
     {
       "type": "Feature",
-      "properties": {},
+      "properties": {
+        "name": "vinicius"
+      },
       "geometry": {
         "type": "Point",
         "coordinates": [
